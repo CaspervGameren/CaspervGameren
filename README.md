@@ -1,16 +1,16 @@
 <div align="center">
 
-![Animated header: Casper van Gameren](https://capsule-render.vercel.app/api?type=waving&color=0:09203f,100:ff6b35&height=180&section=header&text=Casper%20van%20Gameren&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
+<img src="assets/casper-logo.svg" alt="Casper van Gameren logo" width="160" />
 
 # Hey, I'm Casper 👋
 
-[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=FF7849&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=00CF91&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### Developer · CMGT student · Curious builder
 
 I enjoy turning ideas into things you can explore, interact with, and use.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-caspervg.com-FF3E00?style=for-the-badge&logo=safari&logoColor=white)](https://caspervg.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-caspervg.com-00A878?style=for-the-badge&logo=safari&logoColor=white)](https://caspervg.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/casper-van-gameren-045a49338)
 [![YouTube](https://img.shields.io/badge/YouTube-Cuper__Dev-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Cuper_Dev)
 
@@ -71,15 +71,15 @@ React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Rust · 
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=CaspervGameren&color=ff7849&style=flat-square&label=Profile+views)
-![GitHub followers](https://img.shields.io/github/followers/CaspervGameren?style=flat-square&color=ff7849&label=Followers)
+![Profile views](https://komarev.com/ghpvc/?username=CaspervGameren&color=00cf91&style=flat-square&label=Profile+views)
+![GitHub followers](https://img.shields.io/github/followers/CaspervGameren?style=flat-square&color=00cf91&label=Followers)
 
 ![Casper's GitHub streak](https://streak-stats.demolab.com/?user=CaspervGameren&theme=dark&hide_border=true)
 ![Languages in Casper's repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=CaspervGameren&theme=dark&hide_border=true&layout=compact)
 
 </div>
 
-[![Casper's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CaspervGameren&theme=github-compact&hide_border=true&area=true&custom_title=The%20last%2031%20days)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Casper's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CaspervGameren&bg_color=0d1117&color=00cf91&line=00cf91&point=ffffff&area_color=00a878&hide_border=true&area=true&custom_title=The%20last%2031%20days)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ---
 
