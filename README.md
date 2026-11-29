@@ -1,6 +1,10 @@
 <div align="center">
 
+![Animated header: Casper van Gameren](https://capsule-render.vercel.app/api?type=waving&color=0:09203f,100:ff6b35&height=180&section=header&text=Casper%20van%20Gameren&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
+
 # Hey, I'm Casper 👋
+
+[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=FF7849&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### Developer · CMGT student · Curious builder
 
@@ -19,7 +23,8 @@ I enjoy turning ideas into things you can explore, interact with, and use.
 I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Rotterdam. I previously studied software development at Graphic Lyceum Rotterdam, and I enjoy exploring the space between software, design, and creative technology.
 
 - 🌐 Building and refining my [personal portfolio](https://caspervg.com).
-- 🦀 Learning Rust while collaborating with [Toon van Berkel](https://github.com/toon-van-berkel) on **Convoi OS**, a fun experimental project.
+- 📱 Experimenting with **Flutter and Dart** and learning more about app development.
+- 🎓 Learning through Udemy courses and putting new ideas into practice.
 - 🧊 Improving my JavaScript and exploring Three.js.
 - 🔧 Exploring more of Laravel.
 
@@ -33,9 +38,10 @@ I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Ro
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
-**Backend, data & experiments**
+**Mobile, backend & experiments**
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -52,18 +58,28 @@ I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Ro
 <details>
 <summary>More technologies I've worked with</summary>
 
-React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Flutter · Dart · Python · Java · C# · C++ · Lua · WebGL · Sass · PostgreSQL · MongoDB · Firebase · Nginx · Cloudflare · Vercel · Vitest · Arduino · PlatformIO · GIMP · Inkscape · Canva
+React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Rust · Python · Java · C# · C++ · Lua · WebGL · Sass · PostgreSQL · MongoDB · Firebase · Nginx · Cloudflare · Vercel · Vitest · Arduino · PlatformIO · GIMP · Inkscape · Canva
 
 </details>
+
+## Learning in progress
+
+![Udemy](https://img.shields.io/badge/Learning_on-Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
+![Flutter](https://img.shields.io/badge/Currently_exploring-Flutter_%2B_Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ## On GitHub
 
 <div align="center">
 
+![Profile views](https://komarev.com/ghpvc/?username=CaspervGameren&color=ff7849&style=flat-square&label=Profile+views)
+![GitHub followers](https://img.shields.io/github/followers/CaspervGameren?style=flat-square&color=ff7849&label=Followers)
+
 ![Casper's GitHub streak](https://streak-stats.demolab.com/?user=CaspervGameren&theme=dark&hide_border=true)
 ![Languages in Casper's repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=CaspervGameren&theme=dark&hide_border=true&layout=compact)
 
 </div>
+
+[![Casper's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CaspervGameren&theme=github-compact&hide_border=true&area=true&custom_title=The%20last%2031%20days)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ---
 
