@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">Casper van Gameren logo</title>
+  <style>
+    .mark { transform-origin: 120px 120px; animation: arrive 1.1s ease-out both; }
+    .accent { animation: illuminate 4s ease-in-out infinite; }
+    @keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes illuminate { 0%, 100% { opacity: .78; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .mark, .accent { animation: none; } }
+  </style>
+  <rect width="240" height="240" rx="30" fill="#101820"/>
+  <g class="mark">
+    <path fill="#ffffff" d="M67 0h130l-27 38H90l-44 72a5 5 0 0 0 0 7l21 31a4 4 0 0 0 6 0l39-66h128l-25 39h-82L73 220a4 4 0 0 1-7 0L1 116a7 7 0 0 1 0-7z"/>
+    <path class="accent" fill="#00cf91" d="M152 158h86l-50 82H84l22-38h64l7-12h-41z"/>
+  </g>
+</svg>
