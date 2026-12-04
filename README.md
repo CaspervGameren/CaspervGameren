@@ -1,18 +1,18 @@
 <div align="center">
 
-![Animated header: Casper van Gameren](https://capsule-render.vercel.app/api?type=waving&color=0:09203f,100:ff6b35&height=180&section=header&text=Casper%20van%20Gameren&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
+![Animated header: Casper van Gameren](https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:00db92&height=180&section=header&text=Casper%20van%20Gameren&fontSize=42&fontColor=f5f5f5&animation=fadeIn&fontAlignY=36)
 
 # Hey, I'm Casper 👋
 
-[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=FF7849&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=00DB92&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### Developer · CMGT student · Curious builder
 
 I enjoy turning ideas into things you can explore, interact with, and use.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-caspervg.com-FF3E00?style=for-the-badge&logo=safari&logoColor=white)](https://caspervg.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/casper-van-gameren-045a49338)
-[![YouTube](https://img.shields.io/badge/YouTube-Cuper__Dev-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Cuper_Dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-caspervg.com-1f1f1f?style=for-the-badge&logo=safari&logoColor=00db92)](https://caspervg.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=00db92)](https://linkedin.com/in/casper-van-gameren-045a49338)
+[![YouTube](https://img.shields.io/badge/YouTube-Cuper__Dev-1f1f1f?style=for-the-badge&logo=youtube&logoColor=00db92)](https://youtube.com/@Cuper_Dev)
 
 </div>
 
@@ -32,28 +32,28 @@ I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Ro
 
 **Web & interface**
 
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![SvelteKit](https://img.shields.io/badge/SvelteKit-1f1f1f?style=for-the-badge&logo=svelte&logoColor=00db92)
+![TypeScript](https://img.shields.io/badge/TypeScript-1f1f1f?style=for-the-badge&logo=typescript&logoColor=00db92)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f1f1f?style=for-the-badge&logo=javascript&logoColor=00db92)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f1f1f?style=for-the-badge&logo=tailwindcss&logoColor=00db92)
+![Three.js](https://img.shields.io/badge/Three.js-1f1f1f?style=for-the-badge&logo=threedotjs&logoColor=00db92)
 
 **Mobile, backend & experiments**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-1f1f1f?style=for-the-badge&logo=flutter&logoColor=00db92)
+![Dart](https://img.shields.io/badge/Dart-1f1f1f?style=for-the-badge&logo=dart&logoColor=00db92)
+![Laravel](https://img.shields.io/badge/Laravel-1f1f1f?style=for-the-badge&logo=laravel&logoColor=00db92)
+![PHP](https://img.shields.io/badge/PHP-1f1f1f?style=for-the-badge&logo=php&logoColor=00db92)
+![SQLite](https://img.shields.io/badge/SQLite-1f1f1f?style=for-the-badge&logo=sqlite&logoColor=00db92)
+![MySQL](https://img.shields.io/badge/MySQL-1f1f1f?style=for-the-badge&logo=mysql&logoColor=00db92)
 
 **Tools & workflow**
 
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-1f1f1f?style=for-the-badge&logo=bun&logoColor=00db92)
+![Git](https://img.shields.io/badge/Git-1f1f1f?style=for-the-badge&logo=git&logoColor=00db92)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1f1f1f?style=for-the-badge&logo=githubactions&logoColor=00db92)
+![Docker](https://img.shields.io/badge/Docker-1f1f1f?style=for-the-badge&logo=docker&logoColor=00db92)
+![Figma](https://img.shields.io/badge/Figma-1f1f1f?style=for-the-badge&logo=figma&logoColor=00db92)
 
 <details>
 <summary>More technologies I've worked with</summary>
@@ -64,22 +64,22 @@ React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Rust · 
 
 ## Learning in progress
 
-![Udemy](https://img.shields.io/badge/Learning_on-Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
-![Flutter](https://img.shields.io/badge/Currently_exploring-Flutter_%2B_Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Udemy](https://img.shields.io/badge/Learning_on-Udemy-1f1f1f?style=for-the-badge&logo=udemy&logoColor=00db92)
+![Flutter](https://img.shields.io/badge/Currently_exploring-Flutter_%2B_Dart-1f1f1f?style=for-the-badge&logo=flutter&logoColor=00db92)
 
 ## On GitHub
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=CaspervGameren&color=ff7849&style=flat-square&label=Profile+views)
-![GitHub followers](https://img.shields.io/github/followers/CaspervGameren?style=flat-square&color=ff7849&label=Followers)
+![Profile views](https://komarev.com/ghpvc/?username=CaspervGameren&color=00db92&style=flat-square&label=Profile+views)
+![GitHub followers](https://img.shields.io/github/followers/CaspervGameren?style=flat-square&color=00db92&label=Followers)
 
-![Casper's GitHub streak](https://streak-stats.demolab.com/?user=CaspervGameren&theme=dark&hide_border=true)
-![Languages in Casper's repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=CaspervGameren&theme=dark&hide_border=true&layout=compact)
+![Casper's GitHub streak](https://streak-stats.demolab.com/?user=CaspervGameren&theme=dark&hide_border=true&background=1f1f1f&ring=00db92&fire=00db92&currStreakLabel=00db92&sideLabels=f5f5f5&dates=f5f5f5)
+![Languages in Casper's repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=CaspervGameren&theme=dark&hide_border=true&bg_color=1f1f1f&title_color=00db92&text_color=f5f5f5&layout=compact)
 
 </div>
 
-[![Casper's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CaspervGameren&theme=github-compact&hide_border=true&area=true&custom_title=The%20last%2031%20days)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Casper's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CaspervGameren&bg_color=1f1f1f&color=f5f5f5&line=00db92&point=f5f5f5&area_color=00db92&hide_border=true&area=true&custom_title=The%20last%2031%20days)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ---
 
