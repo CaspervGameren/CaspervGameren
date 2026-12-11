@@ -4,11 +4,11 @@
 
 # Hey, I'm Casper 👋
 
-[![Animated text: creating, learning, experimenting](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=00DB92&center=true&vCenter=true&width=500&lines=Building+for+the+web;Experimenting+with+Flutter+%26+Dart;Always+learning%2C+always+creating)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Animated text: building for the web, testing and learning](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2800&pause=1200&color=00DB92&center=true&vCenter=true&width=500&lines=Building+for+the+web;Building+with+SvelteKit+%26+TypeScript;Learning+Vitest+%26+Playwright)](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### Developer · CMGT student · Curious builder
 
-I enjoy turning ideas into things you can explore, interact with, and use.
+I like to understand how things work before I build on them.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-caspervg.com-1f1f1f?style=for-the-badge&logo=safari&logoColor=00db92)](https://caspervg.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=00db92)](https://linkedin.com/in/casper-van-gameren-045a49338)
@@ -20,13 +20,14 @@ I enjoy turning ideas into things you can explore, interact with, and use.
 
 ## A little about me
 
-I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Rotterdam. I previously studied software development at Graphic Lyceum Rotterdam, and I enjoy exploring the space between software, design, and creative technology.
+I'm a software development graduate from Grafisch Lyceum Rotterdam, now studying **Creative Media & Game Technologies** at Hogeschool Rotterdam.
 
-- 🌐 Building and refining my [personal portfolio](https://caspervg.com).
-- 📱 Experimenting with **Flutter and Dart** and learning more about app development.
-- 🎓 Learning through Udemy courses and putting new ideas into practice.
-- 🧊 Improving my JavaScript and exploring Three.js.
-- 🔧 Exploring more of Laravel.
+## What I'm working on
+
+- Rebuilding my [portfolio](https://caspervg.com) with SvelteKit.
+- Building interactive applications in school projects with my CMGT team.
+- Developing [SvelteKit Starter](https://github.com/CaspervGameren/sveltekit-starter), an open-source starting point for new SvelteKit projects.
+- Up next: **caspers-svelte-ui**, my own Svelte component library.
 
 ## What I'm building with
 
@@ -36,12 +37,9 @@ I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Ro
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f1f1f?style=for-the-badge&logo=typescript&logoColor=00db92)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f1f1f?style=for-the-badge&logo=javascript&logoColor=00db92)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f1f1f?style=for-the-badge&logo=tailwindcss&logoColor=00db92)
-![Three.js](https://img.shields.io/badge/Three.js-1f1f1f?style=for-the-badge&logo=threedotjs&logoColor=00db92)
 
-**Mobile, backend & experiments**
+**Backend & data**
 
-![Flutter](https://img.shields.io/badge/Flutter-1f1f1f?style=for-the-badge&logo=flutter&logoColor=00db92)
-![Dart](https://img.shields.io/badge/Dart-1f1f1f?style=for-the-badge&logo=dart&logoColor=00db92)
 ![Laravel](https://img.shields.io/badge/Laravel-1f1f1f?style=for-the-badge&logo=laravel&logoColor=00db92)
 ![PHP](https://img.shields.io/badge/PHP-1f1f1f?style=for-the-badge&logo=php&logoColor=00db92)
 ![SQLite](https://img.shields.io/badge/SQLite-1f1f1f?style=for-the-badge&logo=sqlite&logoColor=00db92)
@@ -58,14 +56,15 @@ I'm a developer studying **Creative Media & Game Technologies** at Hogeschool Ro
 <details>
 <summary>More technologies I've worked with</summary>
 
-React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Rust · Python · Java · C# · C++ · Lua · WebGL · Sass · PostgreSQL · MongoDB · Firebase · Nginx · Cloudflare · Vercel · Vitest · Arduino · PlatformIO · GIMP · Inkscape · Canva
+React · React Native · Next.js · SolidJS · Alpine.js · Livewire · Python · C# · C++ · Lua · Three.js · WebGL · Sass · PostgreSQL · MongoDB · Firebase · Nginx · Cloudflare · Vercel · Arduino · PlatformIO · GIMP · Inkscape · Canva
 
 </details>
 
-## Learning in progress
+## What I'm learning
 
-![Udemy](https://img.shields.io/badge/Learning_on-Udemy-1f1f1f?style=for-the-badge&logo=udemy&logoColor=00db92)
-![Flutter](https://img.shields.io/badge/Currently_exploring-Flutter_%2B_Dart-1f1f1f?style=for-the-badge&logo=flutter&logoColor=00db92)
+**Now:** I'm getting hands-on with **Vitest** for unit tests and **Playwright** for end-to-end tests.
+
+**Later:** I'd like to explore **Flutter (Dart)**, **Rust**, and **Java**.
 
 ## On GitHub
 
